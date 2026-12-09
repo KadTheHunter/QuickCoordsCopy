@@ -1,21 +1,19 @@
-<h1 align="center">Quick Coordinates Copy: Enhanced</h1>
+<div align="center">
 
-<p align="center">
-<a href="https://modrinth.com/mod/quickcoordinatescopy-enhanced">
-<img alt="Current Modrinth Release" src="https://img.shields.io/modrinth/v/BHa3moov?style=for-the-badge&logo=modrinth"/>
-</a>
-<a href="https://github.com/KadTheHunter/QuickCoordsCopy/releases">
-<img alt="Current GitHub Release" src="https://img.shields.io/github/v/release/KadTheHunter/QuickCoordsCopy?label=VERSION&style=for-the-badge&logo=github"/>
-</a>
-<br/><br/>
-<a>
-<img alt="Modrinth Downloads" src="https://img.shields.io/modrinth/dt/BHa3moov?style=for-the-badge&logo=modrinth"/>
-</a>
-<br/><br/>
-<a href="https://buymeacoffee.com/kaddicus" target="_blank">
-<img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="31" width="164">
-</a>
-</p>
+# Quick Coordinates Copy: Enhanced
+
+</div>
+
+<div align="center">
+
+[![Current Modrinth Release](https://img.shields.io/modrinth/v/BHa3moov?style=for-the-badge&logo=modrinth)](https://modrinth.com/mod/quickcoordinatescopy-enhanced)
+[![Current GitHub Release](https://img.shields.io/github/v/release/KadTheHunter/QuickCoordsCopy?label=VERSION&style=for-the-badge&logo=github)](https://github.com/KadTheHunter/QuickCoordsCopy/releases)
+
+![Modrinth Downloads](https://img.shields.io/modrinth/dt/BHa3moov?style=for-the-badge&logo=modrinth)
+
+[![Discord](https://img.shields.io/badge/Discord-Flagship-000000?style=for-the-badge&logo=discord&logoColor=39FF14)](https://discord.gg/gvY4rYTgMa)
+
+</div>
 
 Quick Coordinates Copy: Enhanced is a client-side mod for [Fabric](https://fabricmc.net).
 
@@ -54,6 +52,11 @@ An example of these variables in use:
 ```yaml
 I'm at $x $y $z, looking around $yawSnap ($yaw to be precise, $yawFull more-so!), with a pitch around $pitchSnap ($pitch to be precise, $pitchFull more-so!)
 ```
+
+## Community
+Questions, chat and informal help: [Join the Discord](https://discord.gg/gvY4rYTgMa).
+
+Bugs and feature requests: [GitHub Issues](https://github.com/KadTheHunter/QuickCoordsCopy/issues).
 
 ---
 
